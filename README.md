@@ -1,4 +1,18 @@
 <p align="left">
+    <a href="https://www.youtube.com/@FlyMetalAir?sub_confirmation=1">
+        <img 
+            alt="youtube subscribers" 
+            title="Inscreva-se no meu canal" 
+            src="https://img.shields.io/badge/SUBSCRIBE-1.5K-E05D44?style=for-the-badge&labelColor=CE4630&logo=youtube&logoColor=white"
+        />
+    </a>
+    <a href="https://www.youtube.com/@FlyMetalAir">
+        <img 
+            alt="youtube views" 
+            title="Vizualizações no YouTube" 
+            src="https://img.shields.io/badge/VIEWS-104.8K-E05D44?style=for-the-badge&labelColor=CE4630&logo=youtube&logoColor=white"
+
+</p>
 
 <!--
 **alexzacher/alexzacher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
