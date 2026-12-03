@@ -1,10 +1,14 @@
-<p align="left">
+# Hi! 😄
+- I'm Alexandre Zacher, a Data Analyst with over 5 years of experience, currently studying Data Science at ATU in Ireland. Feel free to check out my projects, **I hope you find something interesting!**
+
+> **Server ADM | Youtuber Creator**
+
+<p align="center">
     <a href="https://www.youtube.com/@FlyMetalAir?sub_confirmation=1">
         <img 
             alt="youtube subscribers" 
             title="Inscreva-se no meu canal" 
             src="https://img.shields.io/badge/SUBSCRIBE-1.5K-E05D44?style=for-the-badge&labelColor=CE4630&logo=youtube&logoColor=white"
-        />
     </a>
     <a href="https://www.youtube.com/@FlyMetalAir">
         <img 
@@ -12,6 +16,10 @@
             title="Vizualizações no YouTube" 
             src="https://img.shields.io/badge/VIEWS-104.8K-E05D44?style=for-the-badge&labelColor=CE4630&logo=youtube&logoColor=white"
 </p>
+
+
+> FRAMEWORK
+
 <img 
     align="left" 
     alt="Python" 
@@ -46,9 +54,17 @@
 />
 <img 
     align="left" 
+    alt="Dashboard creator" 
+    title="Dashboard creator"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://api.iconify.design/fluent-color/chart-multiple-32.svg" 
+/>
+<img 
+    align="left" 
     alt="Power BI" 
     title="Power BI"
-    width="30px" 
+    width="25px" 
     style="padding-right: 10px;" 
     src="https://api.iconify.design/logos/microsoft-power-bi.svg" 
 />
@@ -56,7 +72,7 @@
     align="left" 
     alt="Google Sheet" 
     title="Google Sheet"
-    width="30px" 
+    width="25px" 
     style="padding-right: 10px;" 
     src="https://api.iconify.design/thesvg-color/google-sheets.svg" 
 />
@@ -68,14 +84,7 @@
     style="padding-right: 10px;" 
     src="https://api.iconify.design/thesvg-color/microsoft-excel.svg" 
 />
-<img 
-    align="left" 
-    alt="Dashboard creator" 
-    title="Dashboard creator"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://api.iconify.design/fluent-color/chart-multiple-32.svg" 
-/>
+
 
 <!--
 **alexzacher/alexzacher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
